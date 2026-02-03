@@ -1,0 +1,115 @@
+{
+    "competition": {
+        "id": "fc2f6d52-5fc1-474b-b3c6-f6cbb51edcaf",
+        "name": "aa",
+        "organizer": "aa",
+        "date": "21/02/2026",
+        "location": "sa",
+        "weapon": "ESPADA"
+    },
+    "athletes": [
+        {
+            "id": "acc6e9b8-afe0-474c-a4fc-ef61920c037a",
+            "name": "Laura Méndez Ruiz",
+            "club": "Club Esgrima Levante",
+            "federationId": "FES-2419-LMR",
+            "age": 34,
+            "weapon": "FLORETE"
+        },
+        {
+            "id": "d89356e9-e15f-4e14-a75b-ffabf6bd0519",
+            "name": "Adrián Torres Belmonte",
+            "club": "Sala de Armas Castellón",
+            "federationId": "FES-1987-ATB",
+            "age": 22,
+            "weapon": "SABLE"
+        },
+        {
+            "id": "268cc9cf-5c64-4fd5-996a-0e9fdaee60c6",
+            "name": "Sofía Delgado Martín",
+            "club": "Club Deportivo Valencia Esgrima",
+            "federationId": "FES-2203-SDM",
+            "age": 25
+        }
+    ],
+    "referees": [
+        {
+            "id": "304c4d4a-ee15-450e-bb83-c8fe307dd38b",
+            "name": "Carlos Ibáñez Romero",
+            "federationId": "FES-AR-1022-CIR",
+            "specialties": [
+                "ESPADA",
+                "FLORETE"
+            ]
+        }
+    ],
+    "poules": [
+        {
+            "id": "b7c19e54-76ef-42d8-892b-e05efc4bf003",
+            "matches": [
+                {
+                    "id": "e5cd45b5-1829-4349-a13c-d40b0f7b8a36",
+                    "refereeId": "304c4d4a-ee15-450e-bb83-c8fe307dd38b",
+                    "athlete1": {
+                        "id": "acc6e9b8-afe0-474c-a4fc-ef61920c037a",
+                        "name": "Laura Méndez Ruiz",
+                        "club": "Club Esgrima Levante",
+                        "federationId": "FES-2419-LMR",
+                        "age": 34,
+                        "weapon": "FLORETE"
+                    },
+                    "athlete2": {
+                        "id": "d89356e9-e15f-4e14-a75b-ffabf6bd0519",
+                        "name": "Adrián Torres Belmonte",
+                        "club": "Sala de Armas Castellón",
+                        "federationId": "FES-1987-ATB",
+                        "age": 22,
+                        "weapon": "SABLE"
+                    }
+                },
+                {
+                    "id": "ac014c10-3dd5-4b49-9cb3-b5093f4b2850",
+                    "refereeId": "304c4d4a-ee15-450e-bb83-c8fe307dd38b",
+                    "athlete1": {
+                        "id": "acc6e9b8-afe0-474c-a4fc-ef61920c037a",
+                        "name": "Laura Méndez Ruiz",
+                        "club": "Club Esgrima Levante",
+                        "federationId": "FES-2419-LMR",
+                        "age": 34,
+                        "weapon": "FLORETE"
+                    },
+                    "athlete2": {
+                        "id": "268cc9cf-5c64-4fd5-996a-0e9fdaee60c6",
+                        "name": "Sofía Delgado Martín",
+                        "club": "Club Deportivo Valencia Esgrima",
+                        "federationId": "FES-2203-SDM",
+                        "age": 25
+                    }
+                },
+                {
+                    "id": "b7d7c661-1890-4215-8172-94f4fde337de",
+                    "refereeId": "304c4d4a-ee15-450e-bb83-c8fe307dd38b",
+                    "athlete1": {
+                        "id": "d89356e9-e15f-4e14-a75b-ffabf6bd0519",
+                        "name": "Adrián Torres Belmonte",
+                        "club": "Sala de Armas Castellón",
+                        "federationId": "FES-1987-ATB",
+                        "age": 22,
+                        "weapon": "SABLE"
+                    },
+                    "athlete2": {
+                        "id": "268cc9cf-5c64-4fd5-996a-0e9fdaee60c6",
+                        "name": "Sofía Delgado Martín",
+                        "club": "Club Deportivo Valencia Esgrima",
+                        "federationId": "FES-2203-SDM",
+                        "age": 25
+                    }
+                }
+            ],
+            "refereeIds": [
+                "304c4d4a-ee15-450e-bb83-c8fe307dd38b"
+            ],
+            "piste": "Pista 1"
+        }
+    ]
+}
